@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-clawd-run",
-  "version": "0.8.1",
+  "version": "0.8.2",
   "description": "Clawd 快跑：原创 12 件像素场景道具、低高障碍分色、跳滑引导金币与糖豆心形/菱形/箭头/爪印图案。",
   "type": "module",
   "main": "lib/index.js",
